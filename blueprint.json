@@ -1,0 +1,31 @@
+{
+  "name": "Professional Services",
+  "slug": "website-professional-services",
+  "description": "A credibility-focused website for consultants, accountants, lawyers, and advisors.",
+  "category": "website",
+  "framework": null,
+  "tags": ["consultant", "accountant", "lawyer", "advisor", "financial", "insurance", "tax", "professional"],
+  "is_featured": true,
+  "difficulty": "beginner",
+  "estimated_time": "15 minutes with Host Direct",
+  "commander_tools": [],
+  "app_type": "cx",
+  "sections": [
+    { "id": "hero", "name": "Hero Banner", "purpose": "Establish credibility with business name, value proposition, and CTA" },
+    { "id": "services", "name": "Services", "purpose": "Card grid of service offerings with descriptions" },
+    { "id": "team", "name": "Team / About", "purpose": "Key people with qualifications and headshots" },
+    { "id": "credentials", "name": "Credentials & Trust", "purpose": "Certifications, memberships, awards, and professional body logos" },
+    { "id": "testimonials", "name": "Testimonials", "purpose": "Client testimonials and case study highlights" },
+    { "id": "contact", "name": "Contact", "purpose": "Phone, email, contact form, and calendar booking link" }
+  ],
+  "design": {
+    "colorPalette": "Professional — navy blue or charcoal primary, white background, gold or teal accents",
+    "typography": "Inter or DM Sans throughout, bold headings",
+    "mood": "Authoritative, trustworthy, approachable"
+  },
+  "what_you_build": "A credibility-focused website for consultants, accountants, lawyers, and professional service providers.",
+  "starter_prompt": "I want to build a professional services website using the WaymakerOS Professional Services blueprint. Use host_blueprint_get with blueprint_id \"website-professional-services\" to get the full blueprint, then guide me through building it with Host Direct.",
+  "seo_title": "Professional Services Website Template — Build with AI | WaymakerOS",
+  "seo_description": "Build a professional services website in minutes with AI. Services, team, credentials, testimonials — perfect for consultants, accountants, and lawyers.",
+  "seo_keywords": ["professional services website template", "consultant website builder AI", "accountant website template"]
+}
